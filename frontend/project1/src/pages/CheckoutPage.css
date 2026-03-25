@@ -1,0 +1,125 @@
+/* ===========================
+   Checkout Page Styles
+   =========================== */
+
+.container.my-5 {
+  display: flex;
+  justify-content: center;
+}
+
+.checkout-card {
+  max-width: 500px;          /* ✅ limit width so it looks like a card */
+  margin: 0 auto;            /* ✅ center horizontally */
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  padding: 25px 30px;        /* ✅ balanced padding */
+}
+
+.checkout-card h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #333;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.price-row span:first-child {
+  color: #555;
+}
+
+.price-row span:last-child {
+  font-weight: 600;
+  color: #222;
+}
+
+.price-row.text-success span:last-child {
+  color: #28a745;
+}
+
+.checkout-card hr {
+  margin: 18px 0;
+  border: none;
+  border-top: 1px solid #e0e0e0;
+}
+
+/* Coupon input */
+.checkout-card input.form-control {
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+}
+
+.checkout-card input.form-control:focus {
+  border-color: #2874f0;
+  box-shadow: 0 0 0 2px rgba(40,116,240,0.2);
+}
+
+/* Buttons */
+.checkout-card button {
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px;
+  transition: all 0.2s ease;
+}
+
+/* Dark button */
+.checkout-card .btn-dark {
+  background: #343a40;
+  border: none;
+}
+
+.checkout-card .btn-dark:hover {
+  background: #23272b;
+}
+
+/* Success button */
+.checkout-card .btn-success {
+  background: #28a745;
+  border: none;
+}
+
+.checkout-card .btn-success:hover {
+  background: #218838;
+}
+
+/* Message text */
+.checkout-card p.small {
+  font-size: 13px;
+  color: #666;
+  margin-top: 8px;
+}
+
+/* ===========================
+   Responsive
+   =========================== */
+@media (max-width: 768px) {
+  .checkout-card {
+    max-width: 90%;          /* ✅ shrink card on tablets */
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .checkout-card {
+    max-width: 95%;          /* ✅ almost full width on mobile */
+    padding: 15px;
+  }
+
+  .checkout-card h3 {
+    font-size: 20px;
+  }
+
+  .price-row {
+    font-size: 14px;
+  }
+}

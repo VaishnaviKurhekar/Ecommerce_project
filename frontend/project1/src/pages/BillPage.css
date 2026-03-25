@@ -1,0 +1,50 @@
+.bill-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.bill-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px 30px;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.bill-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.bill-table {
+  margin: 0 auto;
+  width: 90%;
+  text-align: center;
+  border-collapse: collapse;
+}
+
+.bill-table th, .bill-table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.bill-table th {
+  background: #f1f1f1;
+  font-weight: bold;
+}
+
+.grand-total td {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #28a745;
+}
+
+.bill-footer {
+  margin-top: 20px;
+  text-align: center;
+}

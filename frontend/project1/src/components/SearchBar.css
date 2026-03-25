@@ -1,0 +1,49 @@
+/* Search box container */
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin: 1.5rem 0;
+}
+
+/* Wrapper for input + icon */
+.search-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Input field */
+.search-wrapper input[type="text"] {
+  width: 100%;
+  padding: 0.6rem 1rem 0.6rem 2.5rem; /* extra left padding for icon */
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s ease;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* Focus effect */
+.search-wrapper input[type="text"]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0,123,255,0.3);
+}
+
+/* Placeholder styling */
+.search-wrapper input::placeholder {
+  color: #999;
+  font-size: 0.95rem;
+}
+
+/* Icon styling */
+.search-icon {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  font-size: 1.1rem;
+  color: #666;
+  pointer-events: none; /* ensures clicks go to input */
+}

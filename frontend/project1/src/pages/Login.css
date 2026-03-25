@@ -1,0 +1,106 @@
+.login-form {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #f8f9fa;   /* light gray background */
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Labels */
+.login-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* Inputs */
+.login-form input[type="text"],
+.login-form input[type="password"],
+.login-form input[type="submit"] {
+  width: 100%;
+  padding: 0.6rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.login-form input[type="text"]:focus,
+.login-form input[type="password"]:focus {
+  border-color: #1abc9c;   /* teal focus */
+  outline: none;
+}
+
+/* Submit button */
+.login-form input[type="submit"] {
+  background-color: #1abc9c;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-form input[type="submit"]:hover {
+  background-color: #16a085;
+}
+.form-heading {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+/* Error messages */
+.text-danger {
+  color: #e74c3c;   /* red */
+  font-size: 0.9rem;
+  margin-top: -0.5rem;
+  margin-bottom: 0.8rem;
+}
+
+/* Password field wrapper */
+.password-field {
+  position: relative;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.password-field input {
+  width: 100%;
+  padding: 0.6rem;
+  padding-right: 40px; /* space for eye icon */
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.password-field input:focus {
+  border-color: #1abc9c;
+  outline: none;
+}
+
+/* Eye icon inside input */
+.toggle-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.toggle-icon img {
+  width: 20px;
+  height: 20px;
+  opacity: 0.7;
+  transition: opacity 0.3s ease, filter 0.3s ease;
+}
+
+.toggle-icon img:hover {
+  opacity: 1;
+  filter: hue-rotate(120deg); /* subtle teal tint */
+}

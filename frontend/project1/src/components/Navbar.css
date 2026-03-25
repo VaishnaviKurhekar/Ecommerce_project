@@ -1,0 +1,7 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    background-color: #625b5b;
+    color: white;
+}

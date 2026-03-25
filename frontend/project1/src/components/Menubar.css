@@ -1,0 +1,108 @@
+/* Base navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #f8f9fa;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  transition: all 0.3s ease;
+}
+
+/* Shrink effect on scroll */
+.navbar.scrolled {
+  padding: 10px 20px;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: font-size 0.3s ease;
+}
+
+.navbar.scrolled .logo {
+  font-size: 1.2rem;
+}
+
+/* Menu list */
+.menu-bar {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+}
+
+.menu-bar li {
+  cursor: pointer;
+  font-weight: 500;
+  position: relative;
+}
+
+.menu-bar li:hover {
+  color: #007bff;
+}
+
+/* Cart badge */
+.parent-cart {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.cart-icon {
+  font-size: 1.5rem;
+  margin-left: 5px;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -8px;       /* adjust vertical position */
+  right: -8px;     /* adjust horizontal position */
+  background-color: red;
+  color: white;
+  font-size: 0.7rem;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 18px;     /* fixed width */
+  height: 18px;    /* fixed height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  padding: 0;      /* ✅ remove padding so it stays circular */
+}
+/* Hamburger toggle */
+.menu-toggle {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .menu-bar {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #f8f9fa;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    width: 200px;
+    display: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+
+  .menu-bar.open {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
